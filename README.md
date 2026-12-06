@@ -31,7 +31,7 @@ To design and develop UML diagrams for the Online Examination System to represen
 # COMMUNICATION DIAGRAM
 <img width="1212" height="850" alt="Screenshot 2026-12-06 112011" src="https://github.com/user-attachments/assets/7db4d35f-ab21-4cfa-81a4-eba2ab5c0606" />
 
-#ACTIVITY DIAGRAM
+# ACTIVITY DIAGRAM
 <img width="962" height="887" alt="Screenshot 2026-12-06 111653" src="https://github.com/user-attachments/assets/a7f078fa-a32b-426d-b461-2b6a57d235ff" />
 
 # SEQUENCE DIAGRAM
